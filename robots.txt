@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-
 Sitemap: https://dutch71086.github.io/sitemap.xml
